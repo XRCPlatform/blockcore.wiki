@@ -30,7 +30,7 @@ xRhodium is a unique crypto commodity with limited supply and strong use case. I
 
 [How to validate address with REGEX](https://github.com/XRCPlatform/blockcore/wiki/How-to-validate-address-with-REGEX)
 
-[XHow to be notified walletnotify, blocknotify (zmqBlocknotify)](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-be-notified---walletnotify,-blocknotify-(zmqBlocknotify))
+[How to be notified walletnotify, blocknotify (zmqBlocknotify)](https://github.com/XRCPlatform/blockcore/wiki/How-to-be-notified-walletnotify,-blocknotify-(zmqBlocknotify))
 
 ## How to RPCs
 
