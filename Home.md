@@ -16,21 +16,21 @@ xRhodium is a unique crypto commodity with limited supply and strong use case. I
 
 ## How to
 
-[How to run official XRC node](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-run-official-XRC-node)
+[How to run official XRC node](https://github.com/XRCPlatform/blockcore/wiki/How-to-run-Blockcore-XRC-node)
 
-[How to setup firewall for XRC node](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-firewall-for-XRC-node)
+[XHow to setup firewall for XRC node](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-firewall-for-XRC-node)
 
-[How to mine xRhodium (XRC)](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-mine-xRhodium-(XRC))
+[XHow to mine xRhodium (XRC)](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-mine-xRhodium-(XRC))
 
-[How to setup new MiningCore pool for XRC](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-new-MiningCore-pool-for-XRC)
+[XHow to setup new MiningCore pool for XRC](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-new-MiningCore-pool-for-XRC)
 
-[How to setup new YIIMP pool for XRC](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-new-YIIMP-pool-for-XRC)
+[XHow to setup new YIIMP pool for XRC](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-new-YIIMP-pool-for-XRC)
 
-[How to optimize mining pool](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-optimize-mining-pool---Ubuntu)
+[How to optimize mining pool](https://github.com/XRCPlatform/blockcore/wiki/How-to-optimize-mining-pool-Ubuntu)
 
-[How to validate address with REGEX](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-validate-address-with-REGEX)
+[How to validate address with REGEX](https://github.com/XRCPlatform/blockcore/wiki/How-to-validate-address-with-REGEX)
 
-[How to be notified walletnotify, blocknotify (zmqBlocknotify)](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-be-notified---walletnotify,-blocknotify-(zmqBlocknotify))
+[XHow to be notified walletnotify, blocknotify (zmqBlocknotify)](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-be-notified---walletnotify,-blocknotify-(zmqBlocknotify))
 
 ## How to RPCs
 
