@@ -1,4 +1,5 @@
 # About YIMPP (Yii Mining Pool)
+
 **Use at your own risks. NOT TESTED WITH BLOCKCORE NODE**
 
 [YiiMP](https://github.com/tpruvot/yiimp) (Yii Mining Pool) is an open source pool management solution based on [Yii PHP framework](https://www.yiiframework.com/) and it is a fork based on YAAMP source code. Using this software anyone with a minimal knowledge on Linux and PHP can configure a mining pool.
