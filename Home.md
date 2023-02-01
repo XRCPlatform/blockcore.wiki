@@ -16,9 +16,9 @@ xRhodium is a unique crypto commodity with limited supply and strong use case. I
 
 ## How to
 
-[How to run official XRC node](https://github.com/XRCPlatform/blockcore/wiki/How-to-run-Blockcore-XRC-node)
+[How to run Blockcore XRC node](https://github.com/XRCPlatform/blockcore/wiki/How-to-run-Blockcore-XRC-node)
 
-[XHow to setup firewall for XRC node](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-setup-firewall-for-XRC-node)
+[How to setup firewall for Blockcore XRC node](https://github.com/XRCPlatform/blockcore/wiki/How-to-setup-firewall-for-Blockcore-XRC-node)
 
 [XHow to mine xRhodium (XRC)](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-to-mine-xRhodium-(XRC))
 
