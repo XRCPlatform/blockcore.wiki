@@ -24,7 +24,7 @@
 
 * [xRhodium Twitter](https://twitter.com/xrhodium_xrc)
 
-* [xRhodium Discord - Board](https://discordapp.com/invite/WmxceSm)
+* [xRhodium Discord - Board](https://discord.gg/DBZRnGVKjY)
 
 * [xRhodium Bitcoin Talk](https://bitcointalk.org/index.php?topic=2505163.0)
 
