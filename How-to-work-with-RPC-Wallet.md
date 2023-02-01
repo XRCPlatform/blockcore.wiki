@@ -1,28 +1,28 @@
 This "How to" describes the flow of usage wallet in xRhodium node. It is based on following parts:
 
-* [GenerateNewWallet](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#generatenewwallet) - Generate new wallet
+* [GenerateNewWallet](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#generatenewwallet) - Generate new wallet
 
-* [GetNewAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#getnewaddress) - Get new address for your wallet
+* [GetNewAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#getnewaddress) - Get new address for your wallet
 
-* [ValidateAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#validateaddress) - Validate your address
+* [ValidateAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#validateaddress) - Validate your address
 
-* [GetWalletInfo](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#getwalletinfo) - Get information about your wallet
+* [GetWalletInfo](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#getwalletinfo) - Get information about your wallet
 
-* [GetBlockCount](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#getblockcount) - Get block count from block chain
+* [GetBlockCount](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#getblockcount) - Get block count from block chain
 
-* [SendToAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#sendtoaddress) - Send coins to selected address
+* [SendToAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#sendtoaddress) - Send coins to selected address
 
-* [RestoreFromSeed](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#restorefromseed) - Restore your wallet from seed and password
+* [RestoreFromSeed](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#restorefromseed) - Restore your wallet from seed and password
 
-* [RescanBlockchain](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#rescanblockchain) - Function to load transactions from old blocks
+* [RescanBlockchain](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#rescanblockchain) - Function to load transactions from old blocks
 
 * [GetTransaction/GetTransactionByWallet](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#gettransactiongettransactionbywallet) - Return information about specified transaction
 
-* [ListTransactions](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#ListTransactions) - Return list of last send/received transactions
+* [ListTransactions](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#ListTransactions) - Return list of last send/received transactions
 
-* [ListReceivedByAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#listreceivedbyaddress) - The lists the total number of XRC received by each address.
+* [ListReceivedByAddress](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#listreceivedbyaddress) - The lists the total number of XRC received by each address.
 
-* [ListSinceBlock](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#listsinceblock) - Get all transactions in blocks since block [blockhash], or all transactions if omitted..
+* [ListSinceBlock](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#listsinceblock) - Get all transactions in blocks since block [blockhash], or all transactions if omitted..
 
 ## GenerateNewWallet
 
