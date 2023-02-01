@@ -16,7 +16,7 @@ This "How to" describes the flow of usage wallet in xRhodium node. It is based o
 
 * [RescanBlockchain](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#rescanblockchain) - Function to load transactions from old blocks
 
-* [GetTransaction/GetTransactionByWallet](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC---Wallet#gettransactiongettransactionbywallet) - Return information about specified transaction
+* [GetTransaction/GetTransactionByWallet](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#gettransactiongettransactionbywallet) - Return information about specified transaction
 
 * [ListTransactions](https://github.com/XRCPlatform/blockcore/wiki/How-to-work-with-RPC-Wallet#ListTransactions) - Return list of last send/received transactions
 
