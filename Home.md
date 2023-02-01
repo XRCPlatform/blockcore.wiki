@@ -2,17 +2,17 @@
 
 xRhodium is a unique crypto commodity with limited supply and strong use case. Its store-of-value qualities are further supported by a set of features that meet the demand for a long-term crypto investment, incentivize strong-hand investor behaviour and bridge the gap between the world of crypto and traditional investment.
 
-[About X11 algo](https://github.com/XRCPlatform/xrhodiumnode/wiki/About-X11-algo)
+[About X11 algo](https://github.com/XRCPlatform/blockcore/wiki/About-X11-algo)
 
-[How POW XRC DigiShield is working](https://github.com/XRCPlatform/xrhodiumnode/wiki/How-POW-XRC-DigiShield-is-working)
+[How POW XRC DigiShield is working](https://github.com/XRCPlatform/blockcore/wiki/How-POW-XRC-DigiShield-is-working)
 
-[xRhodium (XRC) Units](https://github.com/XRCPlatform/xrhodiumnode/wiki/Units)
+[xRhodium (XRC) Units](https://github.com/XRCPlatform/blockcore/wiki/Units)
 
-[Ports & Used Technology](https://github.com/XRCPlatform/xrhodiumnode/wiki/Ports-&-Used-Technology)
+[Ports](https://github.com/XRCPlatform/blockcore/wiki/Ports)
 
-[Important Links](https://github.com/XRCPlatform/xrhodiumnode/wiki/Important-Links)
+[Important Links](https://github.com/XRCPlatform/blockcore/wiki/Important-Links)
 
-[License - MIT License](https://github.com/XRCPlatform/xrhodiumnode/wiki/License---MIT-License)
+[License - MIT License](https://github.com/XRCPlatform/blockcore/wiki/License-MIT-License)
 
 ## How to
 
