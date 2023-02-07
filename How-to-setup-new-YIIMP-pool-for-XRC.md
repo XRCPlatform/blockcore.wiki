@@ -5,7 +5,7 @@
 [YiiMP](https://github.com/tpruvot/yiimp) (Yii Mining Pool) is an open source pool management solution based on [Yii PHP framework](https://www.yiiframework.com/) and it is a fork based on YAAMP source code. Using this software anyone with a minimal knowledge on Linux and PHP can configure a mining pool.
 
 # Step by step for XRC
-### 1. Buy/rent some server (used Ubuntu 18.04)
+### 1. Buy/rent some server (used Ubuntu 20.04)
 ### 2. Install https://github.com/xavatar/yiimp_install_scrypt
 
 Connect on your VPS =>
